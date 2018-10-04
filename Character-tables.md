@@ -1,4 +1,4 @@
-MZ-80B-ASCII / display table
+# MZ-80B-ASCII / display table
 
 The codes from $01 to $0F are control characters. These values are associated with cursor control characters, which will move the cursor. The code $05 sets the cursor to its home position. The home position is at the first line at its first column normally. The code $06 clears the screen. Both characters can be displayed if you use a Basic.
 
@@ -16,7 +16,9 @@ The character $7F is the carriage return character which will be displayed while
 
 The characters from $A0 to $FE are displayed inverted.
 ![Character set MZ80B](https://original.sharpmz.org/mz-80b/images/ascii.gif)
+
 European MZ-80B-ASCII / display code table 
+
 ( All characters shown in the 40-character display mode.
 The 80-character display mode reduces the width of each
 character displayed to 50 percent. )
