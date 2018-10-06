@@ -6,8 +6,9 @@ Computers also differs in if they use memory mapped I/O or the Z80s IN/OUT comma
 
 
 Memmory mapped I/O MZ-80A
-|Address|Memory Read|Memory Write Device|
-|E000|D7 Resets cursor timerD3 ~ D0|Key strobe 8255|
+|Address|Memory Read|Memory Write|Device|
+|E000||D7 : Resets cursor timer|8255
+|||D3 ~ D0 : Key strobe|8255|
 |E001|D7 ~ D0 ; Key data|
 |E002|D7 : V-Blank|
 ||D6 : Status of cursor timer|
