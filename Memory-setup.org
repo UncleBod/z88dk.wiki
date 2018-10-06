@@ -9,20 +9,16 @@ Memmory mapped I/O MZ-80A
 |Address|Memory Read|Memory Write|Device|
 |E000||D7 : Resets cursor timer|8255
 |||D3 ~ D0 : Key strobe|8255|
-|E001|D7 ~ D0 ; Key data|
-|E002|D7 : V-Blank|
-||D6 : Status of cursor timer|
-||Ds : Read data (cassette)|
-||D4 : READ/WRITE status (cassette)|
-||D3 : Motor ON/OFF (cassette)|
-||D2 : Masking of timer interrupt|
-||D, ; Write data (cassette)|
-||D0 : V-Gate|
-|E003|Mode control|
-|E004|Setting of counter #0 8253|
-|E005|Reading of counter # 1 Setting of counter # 1|
-|E006|Reading of counter #2 Setting of counter #2|
-|E007|Mode control|
+|E001|D7 ~ D0 : Key data||8255|
+|E002|D7 : V-Blank|D3 : Motor ON/OFF (cassette)|8255|
+||D6 : Status of cursor timer|D2 : Masking of timer interrupt|8255|
+||D5 : Read data (cassette)|D1 ; Write data (cassette)|8255|
+||D4 : READ/WRITE status (cassette)|D0 : V-Gate|8255|
+|E003||Mode control|8255|
+|E004||Setting of counter #0|8253|
+|E005|Reading of counter # 1|Setting of counter # 1|8253|
+|E006|Reading of counter #2|Setting of counter #2|8253|
+|E007||Mode control|8253|
 |E008|D7 : Status of tempo timer|
 ||D„ : H-Blank|
 ||D0 ; Sound ON/OFF|
